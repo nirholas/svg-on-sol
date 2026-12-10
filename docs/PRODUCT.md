@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Minify, measure, preview, and package SVG art for a single v1 transaction.
+Wrap your text or SVG markup in a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not minify, validate or preview the SVG.
 
 ## User flow
 

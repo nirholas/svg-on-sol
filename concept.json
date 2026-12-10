@@ -2,7 +2,7 @@
   "slug": "svg-on-sol",
   "name": "SVG on SOL",
   "kind": "art",
-  "description": "Minify, measure, preview, and package SVG art for a single v1 transaction.",
+  "description": "Static browser tool that wraps text or SVG markup you paste in a SHA-256 hashed JSON record with a byte meter against Solana's 4,096-byte v1 limit. It does not minify, validate or preview the SVG: the text is stored as typed.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
